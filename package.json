@@ -41,7 +41,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@types/node": "^26.6.11",
-    "cz-conventional-changelog": "^5.0.1",
+    "cz-conventional-changelog": "^6.0.0",
     "husky": "^9.1.7",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
